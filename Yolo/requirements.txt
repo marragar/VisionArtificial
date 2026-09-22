@@ -1,0 +1,8 @@
+ultralytics==8.4.6
+torch==2.8.0
+numpy==2.0.2
+opencv-python==4.13.0.90
+# Exportación y ejecución del modelo en ONNX
+onnx==1.19.1
+onnxslim==0.1.96
+onnxruntime==1.19.2

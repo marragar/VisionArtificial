@@ -1,0 +1,9 @@
+# Configuración del dataset para YOLO (detección de emociones)
+# Las rutas son relativas a la carpeta de este archivo.
+
+train: dataset/images/train
+val: dataset/images/val
+
+nc: 7
+
+names: [ 'Felicidad', 'Ira', 'Desagradado', 'Sorpresa', 'Neutral', 'Triste', 'Miedo' ]
